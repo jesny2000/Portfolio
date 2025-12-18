@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio - Jesny</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous" />
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow-sm fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand fs-4" href="#">Port<span class="logo">folio</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto text-center">
+        <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item">
+          <a class="nav-link" href="#contact">
+            <button class="btn btn-outline-danger">Contact</button>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- About Hero -->
+<section class="about d-flex flex-column justify-content-center align-items-center text-light" id="about">
+  <div class="text-center mt-5 pt-5">
+    <p class="display-5 fw-bold">Hi, my name is <span class="text-danger">Jesny</span></p>
+    <p class="lead">From technical support to AI & ML — driven by curiosity, data, and problem-solving.</p>
+    <div class="d-flex justify-content-center social-icons mt-3">
+      <a href="#" target="_blank"><i class="bi bi-instagram ss"></i></a>
+      <a href="https://github.com/jesny2000" target="_blank"><i class="bi bi-github ss"></i></a>
+      <a href="https://www.linkedin.com/in/jesny-jaison-05b287228/" target="_blank"><i class="bi bi-linkedin ss"></i></a>
+      <a href="https://drive.google.com/file/d/1Pdt_uIItN0gBS8YL4tKnHsO3GBtH_a2q/view?usp=sharing"><button class="btn btn-outline-danger">Download resume</button></a>
+    </div>
+  </div>
+</section>
+
+<!-- About Me -->
+<section class="about-me bg-light py-5">
+  <div class="container">
+    <h2 class="text-center text-dark mb-4">About Me</h2>
+    <p class="lead text-center text-muted">Computer Science graduate pivoting into AI & ML, combining technical support expertise with Python-based machine learning using <b>Pandas</b>, <b>NumPy</b> and <b>scikit-learn</b>.</p>
+    <p class="text-center text-muted">I enjoy solving complex problems and turning them into elegant, simple solutions. I thrive in collaborative environments and love learning new tools and technologies.</p>
+  </div>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="py-5 bg-white">
+  <div class="container">
+    <h2 class="text-center mb-5 text-danger">PROJECTS</h2>
+    <div class="row g-4">
+
+      <!-- Project 1 -->
+      <div class="col-md-6">
+        <div class="card h-100 shadow">
+          <div class="card-body">
+            <h5 class="card-title text-primary">House price Predicton</h5>
+            <p class="card-text">A machine learning project that predicts house prices using Linear Regression. The model uses features such as house area, number of rooms, and age of the house to estimate property prices from historical data.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Project 2
+      <div class="col-md-6">
+        <div class="card h-100 shadow">
+          <div class="card-body">
+            <h5 class="card-title text-primary">Chat-bot for College Website</h5>
+            <p class="card-text">Built using RASA framework, it answers college-related queries using Natural Language Understanding (NLU).</p>
+          </div>
+        </div> -->
+      <!-- </div> -->
+
+    </div>
+  </div>
+</section>
+
+<!-- Skills -->
+<section id="skills" class="py-5 bg-dark text-light">
+  <div class="container">
+    <h2 class="text-center text-danger mb-5">SKILL SET</h2>
+    <div class="row g-4 text-center">
+
+      <!-- Front-end -->
+      <div class="col-md-4">
+        <div class="card bg-secondary border-0 h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title text-warning">AI / Machine Learning</h5>
+            <p><i class="bi bi-cpu skill-icon"></i> Python</p>
+            <p><i class="bi bi-graph-up skill-icon"></i> NumPy</p>
+            <p><i class="bi bi-bar-chart skill-icon"></i> Pandas</p>
+            <p><i class="bi bi-diagram-3 skill-icon"></i> scikit-learn</p>
+            <p><i class="bi bi-sliders skill-icon"></i> Supervised & Unsupervised Learning</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Back-end -->
+      <div class="col-md-4">
+        <div class="card bg-secondary border-0 h-100 shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title text-warning">Technical Support Tools</h5>
+            <p><i class="bi bi-gear skill-icon"></i> Kafka (Monitoring & Issue Analysis)</p>
+            <p><i class="bi bi-send-check skill-icon"></i> Postman (API Testing & Debugging)</p>
+            <p><i class="bi bi-tools skill-icon"></i> DevCenter</p>
+            <p><i class="bi bi-pc-display skill-icon"></i> Radmin (Remote System Support)</p>
+            <p><i class="bi bi-bug skill-icon"></i> Troubleshooting & Incident Resolution</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4">Contact Me</h2>
+    <form>
+      <div class="row mb-3">
+        <div class="col-md-6">
+          <label for="name" class="form-label">Full Name</label>
+          <input type="text" class="form-control" id="name" placeholder="Your Name" required>
+        </div>
+        <div class="col-md-6">
+          <label for="email" class="form-label">Email Address</label>
+          <input type="email" class="form-control" id="email" placeholder="your@email.com" required>
+        </div>
+      </div>
+      <div class="mb-3">
+        <label for="subject" class="form-label">Subject</label>
+        <input type="text" class="form-control" id="subject" placeholder="Subject" required>
+      </div>
+      <div class="mb-3">
+        <label for="message" class="form-label">Message</label>
+        <textarea class="form-control" id="message" rows="5" placeholder="Write your message here..." required></textarea>
+      </div>
+      <div class="text-center">
+        <button type="submit" class="btn btn-danger px-4">Send Message</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+</body>
+</html>
